@@ -121,7 +121,13 @@ body {
   color: var(--text-pill-active);
 }
 
-.gn-ig {
+.gn-socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.gn-social-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -132,8 +138,14 @@ body {
   transition: color 0.2s;
 }
 
-.gn-ig:hover {
+.gn-social-link:hover {
   color: var(--text);
+}
+
+.gn-sep {
+  width: 1px;
+  height: 12px;
+  background: var(--hairline);
 }
 
 /* Sticky Product Localnav */
@@ -962,7 +974,7 @@ body {
 @media (max-width: 900px) {
   .ln-links,
   .ln-cat,
-  .gn-ig span {
+  .gn-social-link span {
     display: none;
   }
   .arch-body,
