@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kapra Robotics — Global V1, Kortogu UKB, Nara HD, Nara Loadcell</title>
+  <meta name="description" content="Kapra Robotics donanım ailesi: Global V1, Kortogu UKB, Nara HD ve Nara Loadcell." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <!-- Global Minimal Bar (Apple Globalnav Style) -->
+  <div class="globalnav">
+    <div class="container globalnav-inner">
+      <a href="#top" class="gn-brand" aria-label="Kapra Robotics">
+        <img src="assets/brand/kapra_logo_dark.png?v=3" alt="Kapra Robotics" class="gn-logo theme-logo" />
+        <span>Kapra Robotics</span>
+      </a>
+
+      <div class="gn-products" id="productSwitcher" role="tablist" aria-label="Ürün Seçimi">
+        <button class="gn-prod-btn active" data-product="global_v1" role="tab" aria-selected="true" type="button">Global V1</button>
+        <button class="gn-prod-btn" data-product="kortogu_ukb" role="tab" aria-selected="false" type="button">Kortogu UKB</button>
+        <button class="gn-prod-btn" data-product="nara_hd" role="tab" aria-selected="false" type="button">Nara HD</button>
+        <button class="gn-prod-btn" data-product="nara_loadcell" role="tab" aria-selected="false" type="button">Nara Loadcell</button>
+      </div>
+
+      <a href="https://www.instagram.com/kapra_robotics/?hl=tr" target="_blank" rel="noopener noreferrer" class="gn-ig" aria-label="@kapra_robotics Instagram">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <span>@kapra_robotics</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Product Sub-Nav (Apple Localnav Style) -->
+  <header class="localnav" id="localnav">
+    <div class="container localnav-inner">
+      <div class="ln-title-wrap">
+        <a href="#top" class="ln-title" id="localNavTitle">Global V1</a>
+        <span class="ln-cat" id="localNavCat">Asansör Kontrol Sistemi</span>
+      </div>
+
+      <div class="ln-right">
+        <nav class="ln-links" aria-label="Sayfa İçi Gezinme">
+          <a href="#highlights">Öne Çıkanlar</a>
+          <a href="#design">Tasarım</a>
+          <a href="#exploded-showcase">İç Mimari</a>
+          <a href="#architecture">Mimari</a>
+          <a href="#specs">Teknik Özellikler</a>
+        </nav>
+
+        <button class="theme-switch" id="themeToggle" type="button" aria-label="Tema Değiştir">
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <span id="themeToggleText">Koyu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Centered Apple Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow" id="heroName">Global V1</p>
+        <h1 class="hero-headline" id="heroHeadline"></h1>
+
+        <div class="hero-media">
+          <img src="assets/renders/hero_studio.png?v=3" alt="Kapra Robotics 3B Stüdyo Görünümü" class="hero-img" id="heroImg" />
+        </div>
+
+        <p class="hero-lead" id="heroLead"></p>
+
+        <div class="hero-actions">
+          <a href="#exploded-showcase" class="apple-btn">İç mimarisini inceleyin</a>
+          <a href="#specs" class="apple-link">Teknik özellikler ›</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. "İşte öne çıkan başlıklar." (Apple Highlights Carousel) -->
+    <section class="section surface-alt" id="highlights">
+      <div class="container">
+        <div class="sec-header-row">
+          <h2 class="sec-display">İşte öne çıkan başlıklar.</h2>
+          <div class="carousel-arrows">
+            <button class="circle-btn" id="hlPrev" type="button" aria-label="Önceki">‹</button>
+            <button class="circle-btn" id="hlNext" type="button" aria-label="Sonraki">›</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlights-track" id="highlightsTrack"></div>
+
+      <div class="container">
+        <div class="carousel-dots" id="highlightsDots"></div>
+      </div>
+    </section>
+
+    <!-- 3. "Tasarım" + Interactive Angle Switcher (Apple Mac mini "Yakından İnceleyin") -->
+    <section class="section" id="design">
+      <div class="container">
+        <div class="editorial-intro">
+          <p class="eyebrow-muted">Tasarım</p>
+          <h2 class="sec-display-lg" id="designTitle"></h2>
+          <p class="editorial-copy">
+            <strong id="designLead"></strong> <span id="designBody"></span>
+          </p>
+        </div>
+
+        <div class="viewer-stage">
+          <img src="assets/renders/hero_studio.png?v=3" alt="Ürün Açısı" class="viewer-img" id="viewerImg" />
+        </div>
+
+        <div class="viewer-controls">
+          <div class="segmented-bar" id="viewTabs" role="tablist"></div>
+          <p class="viewer-caption" id="viewerCaption"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Pure Pitch-Black Cinema Section: Scroll-Driven Exploded View (Apple Interior Reveal) -->
+    <section class="exploded-cinema" id="exploded-showcase">
+      <div class="exploded-sticky">
+        <div class="container cinema-top">
+          <div>
+            <p class="cinema-eyebrow">İç Mimari</p>
+            <h2 class="cinema-title" id="explodedTitle"></h2>
+          </div>
+          <p class="cinema-sub" id="explodedSub"></p>
+        </div>
+
+        <div class="cinema-canvas-wrap">
+          <canvas id="explodedCanvas" width="1280" height="720"></canvas>
+        </div>
+
+        <div class="container cinema-bottom">
+          <div class="cinema-callout" id="cinemaCallout">
+            <span class="cc-step" id="ccStep">01</span>
+            <p class="cc-copy"><strong id="ccTitle"></strong> <span id="ccText"></span></p>
+          </div>
+
+          <div class="cinema-bar">
+            <button class="cinema-play" id="playPauseBtn" type="button" aria-label="Oynat / Duraklat">
+              <span id="playPauseIcon">▶</span>
+            </button>
+            <input type="range" id="frameScrubber" min="0" max="47" value="0" aria-label="Animasyon ilerlemesi" />
+            <span class="cinema-pct" id="framePercent">0%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Architecture & Bento Metrics (Apple Performance Section) -->
+    <section class="section surface-alt" id="architecture">
+      <div class="container">
+        <div class="editorial-intro">
+          <p class="eyebrow-muted" id="archEyebrow">Mimari</p>
+          <h2 class="sec-display-lg" id="archTitle"></h2>
+        </div>
+
+        <!-- Interactive Zone Card -->
+        <div class="arch-card">
+          <div class="arch-tabs" id="archTabs" role="tablist"></div>
+          <div class="arch-body" id="archBody"></div>
+        </div>
+
+        <!-- 2x2 Minimal Apple Bento Grid -->
+        <div class="bento-grid" id="bentoGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Clean Apple Technical Specifications Table -->
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="specs-header">
+          <div>
+            <p class="eyebrow-muted">Teknik Özellikler</p>
+            <h2 class="sec-display" id="specsTitle">Global V1 teknik özeti.</h2>
+          </div>
+          <button class="apple-btn-outline" id="specsToggle" type="button" aria-expanded="false">
+            <span id="specsToggleLabel">Tümünü göster</span>
+          </button>
+        </div>
+
+        <div class="specs-table" id="specsBody" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Apple Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/kapra_logo_dark.png?v=3" alt="Kapra Robotics" class="footer-logo theme-logo" />
+          <span>Kapra Robotics</span>
+        </div>
+        <div class="footer-nav" id="footerProductLinks">
+          <button type="button" data-product="global_v1">Global V1</button>
+          <button type="button" data-product="kortogu_ukb">Kortogu UKB</button>
+          <button type="button" data-product="nara_hd">Nara HD</button>
+          <button type="button" data-product="nara_loadcell">Nara Loadcell</button>
+          <a href="https://www.instagram.com/kapra_robotics/?hl=tr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Telif Hakkı © 2026 Kapra Robotics. Tüm hakları saklıdır.</span>
+        <span>Türkiye</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/gsap.min.js?v=3"></script>
+  <script src="assets/js/ScrollTrigger.min.js?v=3"></script>
+  <script src="products-data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>

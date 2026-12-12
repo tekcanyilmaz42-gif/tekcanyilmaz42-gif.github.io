@@ -1,0 +1,9 @@
+# Raw 3D GLB sources, PCB analysis JSONs, and local build scripts (not needed for static web)
+assets/3d/
+assets/products/*/3d/
+analysis/
+scripts/
+__pycache__/
+*.glb
+*.pyc
+assets/brand/kapra_logo_raw.jpg
