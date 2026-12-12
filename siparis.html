@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://challenges.cloudflare.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'; object-src 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>PCB Ürettir — Kapra Robotics</title>
+  <meta name="description" content="Kapra Robotics üzerinden Gerber dosyanızı yükleyerek 1–6 katmanlı PCB üretim ve dizgi talebi oluşturun." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png?v=5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="assets/siparis.css?v=5" />
+</head>
+<body>
+  <!-- Üst Küresel Çubuk (index.html ile ortak) -->
+  <div class="globalnav">
+    <div class="container globalnav-inner">
+      <a href="index.html" class="gn-brand" aria-label="Kapra Robotics Ana Sayfa">
+        <img src="assets/brand/kapra_logo_dark.png?v=5" alt="Kapra Robotics" class="gn-logo theme-logo" />
+        <span>Kapra Robotics</span>
+      </a>
+
+      <nav class="gn-products" aria-label="Ürünler ve Hizmetler">
+        <a href="index.html?product=global_v1" class="gn-link-page">Global V1</a>
+        <a href="index.html?product=kortogu_ukb" class="gn-link-page">Kortogu UKB</a>
+        <a href="index.html?product=nara_hd" class="gn-link-page">Nara HD</a>
+        <a href="index.html?product=nara_loadcell" class="gn-link-page">Nara Loadcell</a>
+        <a href="siparis.html" class="gn-link-page active" aria-current="page">PCB Ürettir</a>
+        <a href="takip.html" class="gn-link-page">Sipariş Takip</a>
+      </nav>
+
+      <div class="gn-socials">
+        <a href="https://www.instagram.com/kapra_robotics/?hl=tr" target="_blank" rel="noopener noreferrer" class="gn-social-link" aria-label="@kapra_robotics Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>@kapra_robotics</span>
+        </a>
+        <span class="gn-sep" aria-hidden="true"></span>
+        <a href="https://github.com/tekcanyilmaz42-gif" target="_blank" rel="noopener noreferrer" class="gn-social-link" aria-label="GitHub Profili">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Yapışkan Alt Çubuk -->
+  <header class="localnav">
+    <div class="container localnav-inner">
+      <div class="ln-title-wrap">
+        <a href="siparis.html" class="ln-title">PCB Ürettir</a>
+        <span class="ln-cat">Üretim &amp; Dizgi Siparişi</span>
+      </div>
+
+      <div class="ln-right">
+        <nav class="ln-links" aria-label="Sayfa İçi Gezinme">
+          <a href="#bolum-pcb">Kart Özellikleri</a>
+          <a href="#bolum-dosya">Dosyalar</a>
+          <a href="#bolum-musteri">İletişim</a>
+          <a href="takip.html">Sipariş Takip</a>
+        </nav>
+
+        <button class="theme-switch" id="themeToggle" type="button" aria-label="Tema Değiştir">
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <span id="themeToggleText">Koyu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="container">
+        <p class="hero-eyebrow">Kapra Robotics Üretim</p>
+        <h1 class="hero-headline">Tasarımınızı yükleyin.<br />Üretime hazırlayalım.</h1>
+        <p class="hero-lead">Gerber dosyanızı ve üretim parametrelerinizi iletin; dosyalarınız yalnız teklif ve üretim incelemesi için özel ve kapalı alanda saklanır. Sitede ödeme alınmaz.</p>
+      </div>
+    </section>
+
+    <section class="order-section">
+      <div class="container">
+        <!-- Başarı Sonuç Kartı (gönderim sonrası gösterilir) -->
+        <div class="result-card" id="siparisSonucKarti" hidden aria-live="polite">
+          <span class="result-badge">Sipariş Alındı</span>
+          <h2 class="result-title">Talebiniz başarıyla kaydedildi.</h2>
+          <p class="result-desc">Aşağıdaki sipariş numaranızı ve takip anahtarınızı saklayın. Aynı bilgiler e-posta adresinize de gönderildi.</p>
+
+          <div class="cred-grid">
+            <div class="cred-box">
+              <span>Sipariş Numarası</span>
+              <code id="sonucSiparisNo"></code>
+            </div>
+            <div class="cred-box">
+              <span>Takip Anahtarı (Gizli)</span>
+              <code id="sonucTakipAnahtari"></code>
+            </div>
+            <div class="cred-box">
+              <span>Sunucu Fiyatı / Teklif</span>
+              <code id="sonucFiyat"></code>
+            </div>
+            <div class="cred-box">
+              <span>Durum</span>
+              <code id="sonucDurum"></code>
+            </div>
+          </div>
+
+          <div class="result-actions">
+            <button class="apple-btn" id="bilgiKopyalaBtn" type="button">Bilgileri Kopyala</button>
+            <a href="takip.html" class="apple-btn-outline">Sipariş Takip Sayfasına Git</a>
+          </div>
+        </div>
+
+        <!-- Sipariş Formu + Sağ Özet -->
+        <div id="siparisFormAlani">
+          <form id="pcbSiparisForm" class="order-layout" novalidate>
+            <div class="order-form-col">
+              <!-- 01: PCB Teknik Özellikleri -->
+              <section class="form-card" id="bolum-pcb" aria-labelledby="baslik-pcb">
+                <div class="form-card-head">
+                  <h2 class="form-card-title" id="baslik-pcb">Kart Özellikleri</h2>
+                  <span class="form-step-num">01 / 03</span>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Katman Sayısı</span>
+                  <div class="chip-group" role="radiogroup" aria-label="Katman Sayısı">
+                    <label class="chip-option"><input type="radio" name="katman" value="1" /><span class="chip-label">1 Katman</span></label>
+                    <label class="chip-option"><input type="radio" name="katman" value="2" checked /><span class="chip-label">2 Katman</span></label>
+                    <label class="chip-option"><input type="radio" name="katman" value="4" /><span class="chip-label">4 Katman</span></label>
+                    <label class="chip-option"><input type="radio" name="katman" value="6" /><span class="chip-label">6 Katman</span></label>
+                  </div>
+                </div>
+
+                <div class="field-grid-3">
+                  <div class="field-group">
+                    <label class="field-label" for="pcbAdet">Adet <span class="field-hint">1–1000</span></label>
+                    <input class="apple-input" id="pcbAdet" name="adet" type="number" min="1" max="1000" step="1" value="10" required />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="pcbEn">En (mm) <span class="field-hint">5–500</span></label>
+                    <input class="apple-input" id="pcbEn" name="en_mm" type="number" min="5" max="500" step="0.1" value="100" required />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="pcbBoy">Boy (mm) <span class="field-hint">5–500</span></label>
+                    <input class="apple-input" id="pcbBoy" name="boy_mm" type="number" min="5" max="500" step="0.1" value="80" required />
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Kart Kalınlığı (mm)</span>
+                  <div class="chip-group" role="radiogroup" aria-label="Kart Kalınlığı">
+                    <label class="chip-option"><input type="radio" name="kalinlik" value="0.6" /><span class="chip-label">0,6 mm</span></label>
+                    <label class="chip-option"><input type="radio" name="kalinlik" value="0.8" /><span class="chip-label">0,8 mm</span></label>
+                    <label class="chip-option"><input type="radio" name="kalinlik" value="1.0" /><span class="chip-label">1,0 mm</span></label>
+                    <label class="chip-option"><input type="radio" name="kalinlik" value="1.2" /><span class="chip-label">1,2 mm</span></label>
+                    <label class="chip-option"><input type="radio" name="kalinlik" value="1.6" checked /><span class="chip-label">1,6 mm</span></label>
+                    <label class="chip-option"><input type="radio" name="kalinlik" value="2.0" /><span class="chip-label">2,0 mm</span></label>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Lehim Maskesi Rengi</span>
+                  <div class="chip-group" role="radiogroup" aria-label="Lehim Maskesi Rengi">
+                    <label class="chip-option"><input type="radio" name="lehim_maskesi" value="Yesil" checked /><span class="chip-label"><span class="swatch swatch-yesil"></span>Yeşil</span></label>
+                    <label class="chip-option"><input type="radio" name="lehim_maskesi" value="Siyah" /><span class="chip-label"><span class="swatch swatch-siyah"></span>Siyah</span></label>
+                    <label class="chip-option"><input type="radio" name="lehim_maskesi" value="Mat Siyah" /><span class="chip-label"><span class="swatch swatch-mat-siyah"></span>Mat Siyah</span></label>
+                    <label class="chip-option"><input type="radio" name="lehim_maskesi" value="Mavi" /><span class="chip-label"><span class="swatch swatch-mavi"></span>Mavi</span></label>
+                    <label class="chip-option"><input type="radio" name="lehim_maskesi" value="Kirmizi" /><span class="chip-label"><span class="swatch swatch-kirmizi"></span>Kırmızı</span></label>
+                    <label class="chip-option"><input type="radio" name="lehim_maskesi" value="Beyaz" /><span class="chip-label"><span class="swatch swatch-beyaz"></span>Beyaz</span></label>
+                    <label class="chip-option"><input type="radio" name="lehim_maskesi" value="Sari" /><span class="chip-label"><span class="swatch swatch-sari"></span>Sarı</span></label>
+                  </div>
+                </div>
+
+                <div class="field-grid-2">
+                  <div class="field-group">
+                    <span class="field-label">Serigrafi (Silk) Rengi</span>
+                    <div class="chip-group" role="radiogroup" aria-label="Serigrafi Rengi">
+                      <label class="chip-option"><input type="radio" name="silk_rengi" value="Beyaz" checked /><span class="chip-label">Beyaz</span></label>
+                      <label class="chip-option"><input type="radio" name="silk_rengi" value="Siyah" /><span class="chip-label">Siyah</span></label>
+                      <label class="chip-option"><input type="radio" name="silk_rengi" value="Yok" /><span class="chip-label">Yok</span></label>
+                    </div>
+                  </div>
+
+                  <div class="field-group">
+                    <span class="field-label">Yüzey Kaplama</span>
+                    <div class="chip-group" role="radiogroup" aria-label="Yüzey Kaplama">
+                      <label class="chip-option"><input type="radio" name="yuzey_kaplama" value="HASL" /><span class="chip-label">HASL</span></label>
+                      <label class="chip-option"><input type="radio" name="yuzey_kaplama" value="Kursunsuz HASL" checked /><span class="chip-label">Kurşunsuz HASL</span></label>
+                      <label class="chip-option"><input type="radio" name="yuzey_kaplama" value="ENIG" /><span class="chip-label">ENIG (Altın)</span></label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field-grid-3">
+                  <div class="field-group">
+                    <span class="field-label">Bakır Kalınlığı</span>
+                    <div class="chip-group" role="radiogroup" aria-label="Bakır Kalınlığı">
+                      <label class="chip-option"><input type="radio" name="bakir_oz" value="1" checked /><span class="chip-label">1 oz</span></label>
+                      <label class="chip-option"><input type="radio" name="bakir_oz" value="2" /><span class="chip-label">2 oz</span></label>
+                    </div>
+                  </div>
+
+                  <div class="field-group">
+                    <span class="field-label">Empedans Kontrolü</span>
+                    <div class="chip-group" role="radiogroup" aria-label="Empedans Kontrolü">
+                      <label class="chip-option"><input type="radio" name="empedans" value="hayir" checked /><span class="chip-label">Hayır</span></label>
+                      <label class="chip-option"><input type="radio" name="empedans" value="evet" /><span class="chip-label">Evet</span></label>
+                    </div>
+                  </div>
+
+                  <div class="field-group" id="dizgiSecimGrubu">
+                    <span class="field-label">Dizgi (PCBA)</span>
+                    <div class="chip-group" role="radiogroup" aria-label="Dizgi Seçeneği">
+                      <label class="chip-option"><input type="radio" name="dizgi" value="yok" checked /><span class="chip-label">Yok</span></label>
+                      <label class="chip-option"><input type="radio" name="dizgi" value="var" /><span class="chip-label">Var</span></label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="pcbNot">Üretim Notu <span class="field-hint">Opsiyonel · en fazla 1000 karakter</span></label>
+                  <textarea class="apple-textarea" id="pcbNot" name="not" maxlength="1000" placeholder="V-cut panelleme, özel yığınlama, delik toleransı veya ek notlarınız..."></textarea>
+                </div>
+              </section>
+
+              <!-- 02: Üretim Dosyaları -->
+              <section class="form-card" id="bolum-dosya" aria-labelledby="baslik-dosya">
+                <div class="form-card-head">
+                  <h2 class="form-card-title" id="baslik-dosya">Üretim Dosyaları</h2>
+                  <span class="form-step-num">02 / 03</span>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="gerberDosya">Gerber Arşivi (Zorunlu) <span class="field-hint">.zip, .rar, .7z · maks. 25 MB</span></label>
+                  <div class="dropzone">
+                    <input id="gerberDosya" type="file" accept=".zip,.rar,.7z" required />
+                    <span class="file-meta" id="gerberMeta">Dosya seçilmedi (en fazla 25 MB).</span>
+                  </div>
+                </div>
+
+                <div class="dizgi-files-box" id="dizgiDosyaKutusu" hidden>
+                  <div class="field-group">
+                    <label class="field-label" for="bomDosya">BOM Listesi (Dizgi için zorunlu) <span class="field-hint">.csv, .xlsx</span></label>
+                    <div class="dropzone">
+                      <input id="bomDosya" type="file" accept=".csv,.xlsx" />
+                      <span class="file-meta" id="bomMeta">Dosya seçilmedi (en fazla 25 MB).</span>
+                    </div>
+                  </div>
+
+                  <div class="field-group">
+                    <label class="field-label" for="cplDosya">CPL / Pick-and-Place (Zorunlu) <span class="field-hint">.csv</span></label>
+                    <div class="dropzone">
+                      <input id="cplDosya" type="file" accept=".csv" />
+                      <span class="file-meta" id="cplMeta">Dosya seçilmedi (en fazla 25 MB).</span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- 03: Müşteri Bilgileri & Onaylar -->
+              <section class="form-card" id="bolum-musteri" aria-labelledby="baslik-musteri">
+                <div class="form-card-head">
+                  <h2 class="form-card-title" id="baslik-musteri">İletişim ve Onaylar</h2>
+                  <span class="form-step-num">03 / 03</span>
+                </div>
+
+                <div class="field-grid-2">
+                  <div class="field-group">
+                    <label class="field-label" for="musteriAd">Ad Soyad</label>
+                    <input class="apple-input" id="musteriAd" name="ad_soyad" type="text" autocomplete="name" maxlength="100" required />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="musteriEposta">E-posta</label>
+                    <input class="apple-input" id="musteriEposta" name="eposta" type="email" autocomplete="email" maxlength="160" required />
+                  </div>
+                </div>
+
+                <div class="field-grid-2">
+                  <div class="field-group">
+                    <label class="field-label" for="musteriTelefon">Telefon</label>
+                    <input class="apple-input" id="musteriTelefon" name="telefon" type="tel" autocomplete="tel" maxlength="25" placeholder="+90 5xx xxx xx xx" required />
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="musteriSehir">Fatura / Teslimat Şehri</label>
+                    <input class="apple-input" id="musteriSehir" name="sehir" type="text" autocomplete="address-level1" maxlength="60" required />
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="musteriFirma">Firma / Kurum <span class="field-hint">Opsiyonel</span></label>
+                  <input class="apple-input" id="musteriFirma" name="firma" type="text" autocomplete="organization" maxlength="120" />
+                </div>
+
+                <div class="consent-list">
+                  <label class="consent-row">
+                    <input type="checkbox" id="onayKvkk" required />
+                    <span><button type="button" class="link-inline-btn" id="kvkkAcBtn">KVKK Aydınlatma Metni</button>'ni okudum ve kişisel verilerimin belirtilen amaçla işlenmesini onaylıyorum.</span>
+                  </label>
+                  <label class="consent-row">
+                    <input type="checkbox" id="onayDosya" required />
+                    <span>Yüklediğim Gerber / BOM / CPL dosyalarının yalnızca üretim teklifi ve imalat hazırlığı amacıyla özel alanda saklanıp işlenmesine izin veriyorum.</span>
+                  </label>
+                </div>
+
+                <div class="turnstile-wrap" id="turnstileContainer" aria-label="İnsan doğrulaması"></div>
+              </section>
+            </div>
+
+            <!-- Sağ Yapışkan Özet -->
+            <aside class="summary-col" aria-label="Sipariş Özeti">
+              <div class="summary-card">
+                <h2 class="summary-title">Sipariş Özeti</h2>
+                <ul class="summary-list">
+                  <li><span>Katman</span><strong id="ozetKatman">2 Katman</strong></li>
+                  <li><span>Boyut</span><strong id="ozetBoyut">100 × 80 mm</strong></li>
+                  <li><span>Adet</span><strong id="ozetAdet">10 adet</strong></li>
+                  <li><span>Kalınlık / Bakır</span><strong id="ozetKalinlik">1,6 mm · 1 oz</strong></li>
+                  <li><span>Maske / Silk</span><strong id="ozetRenk">Yesil / Beyaz</strong></li>
+                  <li><span>Yüzey Kaplama</span><strong id="ozetKaplama">Kursunsuz HASL</strong></li>
+                  <li><span>Empedans</span><strong id="ozetEmpedans">Hayır</strong></li>
+                  <li><span>Dizgi</span><strong id="ozetDizgi">Yok (Çıplak PCB)</strong></li>
+                </ul>
+
+                <div class="price-box">
+                  <span class="price-kicker">Anlık Tahmin</span>
+                  <div class="price-value" id="tahminiFiyatDeger">—</div>
+                  <p class="price-note" id="tahminiFiyatNot">Kesin fiyat sunucuda yeniden hesaplanır. Sitede ödeme alınmaz.</p>
+                </div>
+
+                <button class="apple-btn btn-block" id="siparisGonderBtn" type="submit">Siparişi Gönder</button>
+                <p class="size-meter" id="toplamBoyutBilgi">Toplam dosya boyutu: 0 B / 40 MB</p>
+
+                <div class="status-banner" id="siparisDurumMesaj" role="alert" aria-live="polite" hidden></div>
+              </div>
+            </aside>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- KVKK Aydınlatma Metni Taslak Penceresi -->
+  <dialog class="kvkk-dialog" id="kvkkDialog" aria-labelledby="kvkkBaslik">
+    <div class="kvkk-head">
+      <h3 id="kvkkBaslik">KVKK Aydınlatma Metni (Taslak)</h3>
+      <button type="button" class="circle-btn" id="kvkkKapatBtn" aria-label="Kapat">×</button>
+    </div>
+    <div class="kvkk-body">
+      <p><strong>Uyarı:</strong> Bu metin bilgilendirme amaçlı taslaktır; ticari yayından önce hukukçu tarafından gözden geçirilmelidir.</p>
+      <p><strong>Veri Sorumlusu:</strong> Kapra Robotics. İletişim ve sipariş talepleriniz kapsamında paylaştığınız ad soyad, e-posta, telefon, firma, şehir, teknik üretim notları ve Gerber/BOM/CPL dosyaları yalnızca PCB üretim teklifinin hazırlanması, sipariş durumunun bildirilmesi ve yasal yükümlülüklerin yerine getirilmesi amacıyla işlenir.</p>
+      <p><strong>Saklama ve Aktarım:</strong> Dosyalarınız herkese kapalı, yalnızca veri sorumlusunun erişebildiği Google Drive alanında; kayıtlarınız Google Sheets üzerinde tutulur. İnsan doğrulaması amacıyla Cloudflare Turnstile hizmeti kullanılır.</p>
+      <p><strong>Haklarınız:</strong> 6698 sayılı KVKK'nın 11. maddesi uyarınca verilerinizin işlenip işlenmediğini öğrenme, düzeltme, silme ve itiraz haklarınızı iletişim kanallarımızdan talep edebilirsiniz.</p>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/kapra_logo_dark.png?v=5" alt="Kapra Robotics" class="footer-logo theme-logo" />
+          <span>Kapra Robotics</span>
+        </div>
+        <div class="footer-nav">
+          <a href="index.html">Ürün Ailesi</a>
+          <a href="siparis.html">PCB Ürettir</a>
+          <a href="takip.html">Sipariş Takip</a>
+          <a href="https://www.instagram.com/kapra_robotics/?hl=tr" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://github.com/tekcanyilmaz42-gif" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Telif Hakkı © 2026 Kapra Robotics. Tüm hakları saklıdır.</span>
+        <span>Türkiye</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+  <script src="assets/js/gsap.min.js?v=5"></script>
+  <script src="assets/siparis.js?v=5"></script>
+</body>
+</html>

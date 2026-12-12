@@ -121,6 +121,28 @@ body {
   color: var(--text-pill-active);
 }
 
+.gn-link-page {
+  background: transparent;
+  border: 0;
+  color: var(--text-muted);
+  font-family: var(--font);
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 980px;
+  text-decoration: none;
+  transition: color 0.2s, background 0.2s;
+}
+
+.gn-link-page:hover {
+  color: var(--text);
+}
+
+.gn-link-page.active {
+  background: var(--bg-pill-active);
+  color: var(--text-pill-active);
+}
+
 .gn-socials {
   display: inline-flex;
   align-items: center;

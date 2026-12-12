@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; frame-src https://challenges.cloudflare.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://challenges.cloudflare.com; base-uri 'self'; form-action 'self'; object-src 'none';" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Sipariş Takip — Kapra Robotics</title>
+  <meta name="description" content="Kapra Robotics PCB siparişinizin güncel üretim ve teslimat durumunu güvenle sorgulayın." />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png?v=5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="assets/siparis.css?v=5" />
+</head>
+<body>
+  <div class="globalnav">
+    <div class="container globalnav-inner">
+      <a href="index.html" class="gn-brand" aria-label="Kapra Robotics Ana Sayfa">
+        <img src="assets/brand/kapra_logo_dark.png?v=5" alt="Kapra Robotics" class="gn-logo theme-logo" />
+        <span>Kapra Robotics</span>
+      </a>
+
+      <nav class="gn-products" aria-label="Ürünler ve Hizmetler">
+        <a href="index.html?product=global_v1" class="gn-link-page">Global V1</a>
+        <a href="index.html?product=kortogu_ukb" class="gn-link-page">Kortogu UKB</a>
+        <a href="index.html?product=nara_hd" class="gn-link-page">Nara HD</a>
+        <a href="index.html?product=nara_loadcell" class="gn-link-page">Nara Loadcell</a>
+        <a href="siparis.html" class="gn-link-page">PCB Ürettir</a>
+        <a href="takip.html" class="gn-link-page active" aria-current="page">Sipariş Takip</a>
+      </nav>
+
+      <div class="gn-socials">
+        <a href="https://www.instagram.com/kapra_robotics/?hl=tr" target="_blank" rel="noopener noreferrer" class="gn-social-link" aria-label="@kapra_robotics Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>@kapra_robotics</span>
+        </a>
+        <span class="gn-sep" aria-hidden="true"></span>
+        <a href="https://github.com/tekcanyilmaz42-gif" target="_blank" rel="noopener noreferrer" class="gn-social-link" aria-label="GitHub Profili">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="localnav">
+    <div class="container localnav-inner">
+      <div class="ln-title-wrap">
+        <a href="takip.html" class="ln-title">Sipariş Takip</a>
+        <span class="ln-cat">Güvenli Durum Sorgulama</span>
+      </div>
+
+      <div class="ln-right">
+        <nav class="ln-links" aria-label="Sayfa İçi Gezinme">
+          <a href="siparis.html">Yeni Sipariş Oluştur</a>
+          <a href="index.html">Ürün Ailesi</a>
+        </nav>
+
+        <button class="theme-switch" id="themeToggle" type="button" aria-label="Tema Değiştir">
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <span id="themeToggleText">Koyu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="container">
+        <p class="hero-eyebrow">Sipariş Takip</p>
+        <h1 class="hero-headline">Siparişinizin durumunu<br />anında görün.</h1>
+        <p class="hero-lead">Yalnız sipariş numaranız, e-posta adresiniz ve size özel 128 bit takip anahtarınız birlikte doğrulandığında durum bilgisi gösterilir.</p>
+      </div>
+    </section>
+
+    <section class="order-section">
+      <div class="container track-container">
+        <form id="siparisTakipForm" class="form-card" novalidate>
+          <div class="form-card-head">
+            <h2 class="form-card-title">Durum Sorgula</h2>
+            <span class="form-step-num">Üçlü Doğrulama</span>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="takipSiparisNo">Sipariş Numarası <span class="field-hint">Örn. PCB-261212-A7K9M</span></label>
+            <input class="apple-input" id="takipSiparisNo" name="siparis_no" type="text" maxlength="32" autocomplete="off" required />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="takipEposta">Kayıtlı E-posta Adresi</label>
+            <input class="apple-input" id="takipEposta" name="eposta" type="email" maxlength="160" autocomplete="email" required />
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="takipAnahtari">Takip Anahtarı <span class="field-hint">Onay e-postanızdaki 32 karakterli anahtar</span></label>
+            <div class="pass-wrap">
+              <input class="apple-input" id="takipAnahtari" name="takip_anahtari" type="password" maxlength="64" autocomplete="off" required />
+              <button type="button" class="pass-toggle" id="anahtarGosterBtn">Göster</button>
+            </div>
+          </div>
+
+          <div class="turnstile-wrap" id="turnstileContainer" aria-label="İnsan doğrulaması"></div>
+
+          <button class="apple-btn btn-block" id="takipSorgulaBtn" type="submit">Durumu Sorgula</button>
+          <div class="status-banner" id="takipDurumMesaj" role="alert" aria-live="polite" hidden></div>
+        </form>
+
+        <!-- Takip Sonuç Kartı (tümü textContent ile doldurulur; Drive bağlantısı içermez) -->
+        <section class="result-card" id="takipSonucKarti" hidden aria-live="polite">
+          <span class="result-badge" id="tsDurum"></span>
+          <h2 class="result-title" id="tsSiparisNo"></h2>
+          <p class="result-desc" id="tsPcbOzet"></p>
+
+          <div class="timeline" id="takipZamanCizelgesi" aria-label="Sipariş Aşamaları"></div>
+
+          <div class="cred-grid">
+            <div class="cred-box">
+              <span>Müşteri</span>
+              <code id="tsAd"></code>
+            </div>
+            <div class="cred-box">
+              <span>Sipariş Tarihi</span>
+              <code id="tsTarih"></code>
+            </div>
+            <div class="cred-box">
+              <span>Sunucu Fiyatı / Teklif</span>
+              <code id="tsFiyat"></code>
+            </div>
+            <div class="cred-box">
+              <span>Dosya Güvenliği</span>
+              <code>Özel alanda korunuyor</code>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/kapra_logo_dark.png?v=5" alt="Kapra Robotics" class="footer-logo theme-logo" />
+          <span>Kapra Robotics</span>
+        </div>
+        <div class="footer-nav">
+          <a href="index.html">Ürün Ailesi</a>
+          <a href="siparis.html">PCB Ürettir</a>
+          <a href="takip.html">Sipariş Takip</a>
+          <a href="https://www.instagram.com/kapra_robotics/?hl=tr" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://github.com/tekcanyilmaz42-gif" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Telif Hakkı © 2026 Kapra Robotics. Tüm hakları saklıdır.</span>
+        <span>Türkiye</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+  <script src="assets/js/gsap.min.js?v=5"></script>
+  <script src="assets/siparis.js?v=5"></script>
+</body>
+</html>

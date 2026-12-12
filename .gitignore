@@ -1,4 +1,16 @@
-# Raw 3D GLB sources, PCB analysis JSONs, and local build scripts (not needed for static web)
+# Gizli anahtarlar, ortam dosyaları ve kimlik bilgileri (ASLA depoya girmez)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
+client_secret*.json
+service-account*.json
+.clasprc.json
+.clasp.json
+
+# Statik web yayını için gerekmeyen ham 3B kaynaklar, analizler ve yerel betikler
 assets/3d/
 assets/products/*/3d/
 analysis/
