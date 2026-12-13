@@ -1,4 +1,4 @@
-window.KAPRA_ASSET_VER = "v3";
+window.KAPRA_ASSET_VER = "v6";
 
 window.KAPRA_PRODUCTS = {
   global_v1: {
@@ -424,6 +424,112 @@ window.KAPRA_PRODUCTS = {
       { cat: "Modüller ve Sensörler", rows: ["U1: ESP32 DevKit V1 30-Pin (Wi-Fi + BLE + USB seri)", "U2: HX711 24-Bit Loadcell Amplifikatör Modülü", "U3: ACS758LCB Hall-Effect Yüksek Akım Sensörü Modülü (CJMCU-758)"] },
       { cat: "Bağlantılar", rows: ["J1: 4-Pin 5,08 mm vidalı Loadcell klemensi", "J2: 0–25 V Gerilim Sensörü girişi + 2× 10 kΩ / 2× 100 nF filtre", "J4: 2-Pin 5,08 mm 5 V güç giriş klemensi"] },
       { cat: "3B STEP Modelleri (Yeni)", rows: ["ESP32_DevKitV1_30P.step · HX711_Module.step · ACS758_Module.step", "Nara_loadcell.3dshapes, .pretty ve .kicad_pcb içine %100 bağlı (0 eksik model)"] }
+    ]
+  },
+
+  donence_stepper: {
+    id: "donence_stepper",
+    name: "Dönence-27",
+    category: "Akıllı Step Motor Sürücü",
+    heroHeadline: "50 × 50 mm gövde.\nSessiz kapalı çevrim.",
+    heroLead: "NEMA motor arkasına doğrudan oturan akıllı kapalı çevrim step sürücü. TMC2209 sessiz sürüş, ESP32-S3 kablosuz kontrol, 12-bit manyetik enkoder ve 20 V USB-C PD tek kartta.",
+    heroImg: "assets/products/donence_stepper/renders/hero_studio.png",
+    framesBase: "assets/products/donence_stepper/frames",
+    highlights: [
+      {
+        lead: "12-bit manyetik kapalı çevrim.",
+        body: "Kartın alt yüzünde motor miline merkezlenmiş AS5600 manyetik açı sensörü ve 10 kΩ NTC sıcaklık sensörüyle gerçek zamanlı konum ve ısı koruması.",
+        stat: "12-Bit",
+        statSub: "AS5600 kapalı çevrim enkoder",
+        img: "assets/products/donence_stepper/renders/hero_studio.png"
+      },
+      {
+        lead: "98,5/100 EMC ve −%51 düşük döngü endüktansı.",
+        body: "loopviz ile 7,39 nH'den 3,61 nH'ye indirilen TPS54202 sıcak döngüsü ve kicad-happy'de 98,5/100 EMC skoru ile olağanüstü temiz anahtarlama.",
+        stat: "98,5 / 100",
+        statSub: "EMC skoru · 3,61 nH sıcak döngü",
+        img: "assets/products/donence_stepper/renders/hero_exploded.png"
+      },
+      {
+        lead: "Tek kablodan 20 V USB-C PD güç.",
+        body: "CH224K USB-C PD denetleyici (5–20 V), SMF24A TVS koruması ve TPS54202 2 A buck ile harici adaptör karmaşası olmadan doğrudan USB-C besleme.",
+        stat: "5–20 V PD",
+        statSub: "CH224K + SMF24A TVS",
+        img: "assets/products/donence_stepper/renders/view_top.png"
+      },
+      {
+        lead: "KiTherm sonlu eleman ısıl doğrulamalı.",
+        body: "TMC2209 (2 A RMS, UART) ve 1 mm termal ped ile motor gövdesinde yalnızca 65,3 °C; kicad-happy termal skorunda 100/100.",
+        stat: "65,3 °C",
+        statSub: "KiTherm SPARTA · 100/100 termal",
+        img: "assets/products/donence_stepper/renders/kicad_iso.png"
+      }
+    ],
+    designTitle: "Motorun arkasına tam oturan\n50 × 50 mm mimari.",
+    designLead: "2 katmanlı, 628 geçiş delikli ve 0 DRC hatalı kart,",
+    designBody: "üst yüzde ESP32-S3, TMC2209, USB-C PD, Qwiic I2C ve 5 kontrol butonunu; alt yüzde ise motor miline hizalı AS5600 enkoderi ve NTC sıcaklık sensörünü bir araya getirir.",
+    views: [
+      { label: "Stüdyo", src: "assets/products/donence_stepper/renders/hero_studio.png", cap: "Dönence-27 v1.2 — 50 × 50 mm kapalı çevrim akıllı step sürücü." },
+      { label: "Üstten", src: "assets/products/donence_stepper/renders/view_top.png", cap: "ESP32-S3-MINI-1, TMC2209, CH224K USB-C PD, Qwiic ve 5 kenar butonu." },
+      { label: "Patlayan Görünüm", src: "assets/products/donence_stepper/renders/hero_exploded.png", cap: "Üst sürücü/MCU katı yukarı, alt yüzdeki AS5600 enkoder ve NTC sensörü aşağı ayrılır." },
+      { label: "İzometrik", src: "assets/products/donence_stepper/renders/kicad_iso.png", cap: "KiCad 10 izometrik görünüm — 1.315 saf 45°/90° yol, 628 via, 0 hata." }
+    ],
+    explodedTitle: "Sürücü, enkoder ve Wi-Fi.\nTek bir karede.",
+    explodedSub: "Üstte TMC2209 + ESP32-S3 + USB-C PD, altta mil merkezli AS5600 enkoder.",
+    callouts: [
+      { step: "01", title: "50 × 50 mm 2 katman.", text: "52/52 ağ tam bağlı, 628 via, 0 DRC hatası ve açık alt soğutma penceresi." },
+      { step: "02", title: "TMC2209 sessiz sürüş.", text: "2 A RMS akım, UART yapılandırma, 6,25–6,37 nH optimize A/B köprü döngüleri." },
+      { step: "03", title: "ESP32-S3 + USB-C PD.", text: "8 MB Flash Wi-Fi/BLE kontrolcü, CH224K 5–20 V PD girişi ve 3,61 nH TPS54202 buck." },
+      { step: "04", title: "Alt yüzde AS5600 & NTC.", text: "Motor miline merkezli 12-bit manyetik açı ölçümü ve 10 kΩ motor sıcaklık izleme." }
+    ],
+    archEyebrow: "Mimari",
+    archTitle: "loopviz, KiTherm ve SPICE ile doğrulanmış güç.",
+    archZones: [
+      {
+        tab: "Sürücü & Enkoder",
+        title: "TMC2209 2 A RMS sessiz sürüş ve AS5600 kapalı çevrim.",
+        desc: "TMC2209-LA-T sürücü UART üzerinden dinamik akım kontrolü sunar. Alt yüzdeki AS5600-ASOM 12-bit manyetik enkoder ve 10 kΩ NTC sensörü adım kaçırma ve ısınmayı anlık izler.",
+        stats: [
+          { val: "TMC2209", lbl: "2 A RMS · StealthChop2 + UART" },
+          { val: "12-Bit", lbl: "AS5600 manyetik açı sensörü" },
+          { val: "65,3 °C", lbl: "Motor üstü KiTherm sıcaklığı" },
+          { val: "10 kΩ NTC", lbl: "Alt yüz motor ısı sensörü" }
+        ]
+      },
+      {
+        tab: "USB-C PD & Buck",
+        title: "CH224K 20 V PD girişi ve 3,61 nH ultra-düşük döngü.",
+        desc: "Tek USB-C kablosundan 5–20 V güç çeker. VBUS hattı SMF24A TVS ve 50 V X7R kondansatörlerle korunur; TPS54202 buck sıcak döngüsü loopviz ile %51 küçültülmüştür.",
+        stats: [
+          { val: "5–20 V PD", lbl: "CH224K USB-C PD alıcı" },
+          { val: "3,61 nH", lbl: "TPS54202 sıcak döngü (−%51)" },
+          { val: "SMF24A", lbl: "VBUS TVS aşırı gerilim koruması" },
+          { val: "< 10 mΩ", lbl: "1 MHz dekuplaj empedansı" }
+        ]
+      },
+      {
+        tab: "ESP32-S3 & Arayüz",
+        title: "Kablosuz ESP32-S3 kontrol, Qwiic I2C ve 5 buton.",
+        desc: "ESP32-S3-MINI-1-N8 (8 MB Flash) ile Wi-Fi/BLE üzerinden uzaktan konum kontrolü yapılır. Qwiic/STEMMA-QT I2C, AUX IO, 5 kenar butonu ve 3 durum LED'i hızlı devreye alma sağlar.",
+        stats: [
+          { val: "ESP32-S3", lbl: "Wi-Fi + BLE · 8 MB Flash" },
+          { val: "Qwiic I2C", lbl: "JST-SH 4P + AUX 3P arayüz" },
+          { val: "98,5 / 100", lbl: "kicad-happy EMC skoru" },
+          { val: "9 / 9", lbl: "SPICE alt devre doğrulaması" }
+        ]
+      }
+    ],
+    bento: [
+      { stat: "98,5 / 100", label: "EMC skoru", lead: "Olağanüstü temiz tasarım.", text: "kicad-happy EMC denetiminde 98,5/100 skor ve 1 MHz'de 10 mΩ altı dekuplaj." },
+      { stat: "3,61 nH", label: "Sıcak döngü (−%51)", lead: "loopviz ile optimize edildi.", text: "TPS54202 sıcak döngüsü 7,39 nH'den 3,61 nH'ye ve tek üst katmana indirildi." },
+      { stat: "65,3 °C", label: "KiTherm FEA", lead: "Sonlu eleman ısıl doğrulama.", text: "1 mm gap pad ile motor üstünde 1,26 A RMS yükte serin ve güvenli çalışma." },
+      { stat: "0 Hata", label: "KiCad 10 DRC", lead: "Üretime hazır BOM + CPL.", text: "70 footprint, 52/52 bağlı ağ, LCSC BOM/CPL ve asimetrik fiducial işaretleri." }
+    ],
+    specs: [
+      { cat: "Boyut ve Katman", rows: ["50,0 × 50,0 mm · 2 Katman · 1.315 iz (saf 45°/90°) · 628 via", "70 footprint (51 üst, 19 alt) · 52/52 ağ %100 bağlı · 0 DRC hatası"] },
+      { cat: "Motor Sürücü ve Kapalı Çevrim", rows: ["TMC2209-LA-T (QFN-28, 2 A RMS, UART, StealthChop2)", "AS5600-ASOM 12-bit manyetik açı enkoderi (alt yüz, motor miline merkezli)", "10 kΩ B3950 NTC motor sıcaklık sensörü (alt yüz) + 2× 0,1 Ω 1206 şönt"] },
+      { cat: "İşlemci, Güç ve Arayüzler", rows: ["ESP32-S3-MINI-1-N8 (Wi-Fi + BLE, 8 MB Flash)", "CH224K USB-C PD (5–20 V) + SMF24A TVS + 10 µF 50 V giriş kondansatörleri", "TPS54202DDCR (4,5–28 V → 3,3 V / 2 A senkron buck, 3,61 nH döngü)", "JST-XH 4P motor, Qwiic/STEMMA-QT I2C, AUX 3P, 5× B3U-1000P buton, 3× LED"] },
+      { cat: "Doğrulama (loopviz + KiTherm + kicad-happy)", rows: ["loopviz: TPS54202 3,61 nH (−%51), TMC2209 A/B köprüleri 6,37 / 6,25 nH", "KiTherm (SPARTA FEA): motor üstünde 1 mm gap pad ile TMC 65,3 °C, ESP32 50 °C", "kicad-happy: Termal 100/100 · EMC 98,5/100 · SPICE 9/9 geçiş · LCSC BOM/CPL hazır"] }
     ]
   }
 };
